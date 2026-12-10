@@ -39,7 +39,7 @@
     const DEPURAR = true;
     // Reserva quando a fonte falha: o canal da CNN Brasil (o antigo JU2xDvwQjDY dava erro 150).
     const VIDEO_RESERVA_ID = CANAL_ID;
-    const ATUALIZAR_VIDEO_MIN = 30;
+    const ATUALIZAR_VIDEO_MIN = 180;
     const TEMPO_EXIBICAO_PAINEL = 8000;
     const TEMPO_EXIBICAO_CHAMADOR = 8000;  // mesmo tempo do Amigo
 
